@@ -5,7 +5,56 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>PREPARE Trial Resource Hub</title>
+/* Navigation Bar */
 
+.navbar {
+    background: white;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #0f172a;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #334155;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.nav-links a:hover {
+    color: #2563eb;
+}
+
+@media(max-width: 900px) {
+    .navbar {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+}
 <style>
 
 :root{
@@ -28,7 +77,33 @@ body{
     color:var(--text);
     line-height:1.6;
 }
-    
+  <!-- PREPARE Navigation Bar -->
+
+<nav class="navbar">
+
+    <a href="index.html" class="nav-logo">
+        PREPARE
+    </a>
+
+    <div class="nav-links">
+
+        <a href="index.html">Home</a>
+
+        <a href="#about">About PREPARE</a>
+
+        <a href="#resources">Publications</a>
+
+        <a href="#resources">Educational Resources</a>
+
+        <a href="#resources">Implementation Toolkit</a>
+
+        <a href="#resources">Dissemination Research</a>
+
+        <a href="#contact">Contact</a>
+
+    </div>
+
+</nav>  
 .hero{
     background:
         linear-gradient(
