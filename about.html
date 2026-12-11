@@ -10,8 +10,6 @@
 
 <style>
 
-/* GENERAL DESIGN */
-
 :root {
     --navy: #0f172a;
     --blue: #2563eb;
@@ -130,8 +128,6 @@ body {
     margin-bottom: 20px;
 }
 
-/* SECTION INTRODUCTION */
-
 .section-intro {
     font-size: 1.1rem;
     color: #475569;
@@ -192,7 +188,7 @@ body {
     font-size: 0.95rem;
 }
 
-/* STUDY DESIGN */
+/* STUDY DETAILS */
 
 .study-box {
     background: white;
@@ -220,7 +216,7 @@ body {
     margin-bottom: 0;
 }
 
-/* KEY FINDINGS */
+/* FINDINGS */
 
 .finding-card {
     background: white;
@@ -246,7 +242,14 @@ body {
     margin-bottom: 18px;
 }
 
-/* HIGHLIGHT BOX */
+.result-number {
+    color: var(--blue);
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+/* HIGHLIGHT */
 
 .highlight {
     background: #eaf2ff;
@@ -276,6 +279,15 @@ body {
 
 .button:hover {
     background: #1d4ed8;
+}
+
+/* INVESTIGATOR CARDS */
+
+.investigator-role {
+    color: var(--blue);
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
 }
 
 /* FOOTER */
@@ -363,7 +375,7 @@ footer {
 
         <p>
             Advancing evidence-based surgical skin antisepsis
-            through rigorous clinical research, education,
+            through clinical research, education,
             and dissemination.
         </p>
 
@@ -375,6 +387,7 @@ footer {
 
 <main class="container">
 
+
 <!-- SECTION 1: OVERVIEW -->
 
 <section class="content-section" id="overview">
@@ -383,33 +396,61 @@ footer {
 
     <p class="section-intro">
 
-        The PREPARE Trial investigated whether the choice
-        of preoperative skin antiseptic solution influences
-        the risk of surgical site infection among patients
-        undergoing surgery for extremity fractures.
+        PREPARE is a multicenter, multiperiod,
+        cluster-randomized crossover trial
+        evaluating preoperative antiseptic skin
+        solutions in patients undergoing surgical
+        fixation of extremity fractures.
 
     </p>
 
     <p>
 
-        PREPARE was a multicenter randomized clinical trial
-        comparing two commonly used alcohol-based
-        antiseptic formulations.
-
-        The trial evaluated whether iodine povacrylex
-        in alcohol or chlorhexidine gluconate in alcohol
-        was more effective in preventing surgical site
-        infections following fracture surgery.
+        The trial compared 0.7% iodine povacrylex
+        in 74% isopropyl alcohol with
+        2% chlorhexidine gluconate in
+        70% isopropyl alcohol.
 
     </p>
 
     <p>
 
-        The findings provide evidence to help inform
-        preoperative antisepsis practices in
-        orthopaedic trauma care.
+        PREPARE is part of the PREP-IT program
+        (A Program of Randomized Trials to Evaluate
+        Pre-operative Antiseptic Skin Solutions
+        in Orthopaedic Trauma).
 
     </p>
+
+    <p>
+
+        The PREP-IT program includes two randomized
+        clinical trials evaluating surgical skin
+        antisepsis in orthopaedic trauma:
+        A-PREP and PREPARE.
+
+    </p>
+
+    <div class="highlight">
+
+        <h3>PREP-IT Program</h3>
+
+        <p>
+
+            A-PREP evaluated aqueous antiseptic
+            solutions in open fractures.
+
+        </p>
+
+        <p>
+
+            PREPARE evaluated alcohol-based
+            antiseptic solutions in open
+            and closed fractures.
+
+        </p>
+
+    </div>
 
 </section>
 
@@ -422,38 +463,36 @@ footer {
 
     <p>
 
-        Surgical site infections are a significant
-        complication following orthopaedic fracture
-        surgery.
+        Surgical site infections are an important
+        complication following orthopaedic
+        fracture surgery.
 
-        These infections can contribute to additional
-        procedures, prolonged treatment, increased
-        healthcare utilization, and patient morbidity.
+        Preoperative skin antisepsis is a
+        standard component of surgical
+        infection prevention.
 
     </p>
 
     <p>
 
-        Preoperative skin antisepsis is an important
-        component of surgical infection prevention.
-
-        However, uncertainty regarding the comparative
-        effectiveness of commonly used antiseptic
-        solutions motivated the PREPARE Trial.
+        The PREPARE Trial was designed to
+        address uncertainty regarding the
+        comparative effectiveness of
+        commonly used alcohol-based
+        antiseptic skin solutions.
 
     </p>
 
     <div class="highlight">
 
-        <h3>Primary Research Objective</h3>
+        <h3>Clinical Question</h3>
 
         <p>
 
-            To compare the effectiveness of iodine
-            povacrylex in alcohol with chlorhexidine
-            gluconate in alcohol for preventing
-            surgical site infections following
-            extremity fracture surgery.
+            For patients with an extremity fracture
+            undergoing fracture fixation, should
+            the extremity receive iodophor or
+            chlorhexidine antiseptic skin preparation?
 
         </p>
 
@@ -471,61 +510,62 @@ footer {
     <p>
 
         PREPARE was conducted as a multicenter,
-        multiperiod, cluster-randomized crossover trial.
-
-        Participating clinical sites used the assigned
-        antiseptic solution according to the
-        trial's randomized crossover design.
+        multiperiod, cluster-randomized
+        crossover trial.
 
     </p>
 
-    <!-- STUDY STATISTICS -->
+    <p>
+
+        Adult patients undergoing surgical
+        fixation of open or closed extremity
+        fractures were included in the trial.
+
+    </p>
 
     <div class="stats">
 
         <div class="stat">
 
-            <div class="stat-number">XX</div>
+            <div class="stat-number">8,485</div>
 
             <div class="stat-label">
-                Participants
+                PREPARE Participants
             </div>
 
         </div>
 
         <div class="stat">
 
-            <div class="stat-number">XX</div>
+            <div class="stat-number">6,785</div>
 
             <div class="stat-label">
-                Clinical Sites
+                Closed Fracture Participants
             </div>
 
         </div>
 
         <div class="stat">
 
-            <div class="stat-number">XX</div>
+            <div class="stat-number">1,700</div>
 
             <div class="stat-label">
-                Study Duration
+                Open Fracture Participants
             </div>
 
         </div>
 
         <div class="stat">
 
-            <div class="stat-number">XX</div>
+            <div class="stat-number">2024</div>
 
             <div class="stat-label">
-                Participating Regions
+                Primary Publication Year
             </div>
 
         </div>
 
     </div>
-
-    <!-- STUDY DETAILS -->
 
     <div class="study-box">
 
@@ -542,14 +582,23 @@ footer {
 
         <div class="study-item">
 
+            <h3>Study Population</h3>
+
+            <p>
+                Adult patients with open or closed
+                extremity fractures undergoing
+                surgical fixation.
+            </p>
+
+        </div>
+
+        <div class="study-item">
+
             <h3>Intervention</h3>
 
             <p>
-                Iodine povacrylex in isopropyl alcohol.
-            </p>
-
-            <p>
-                Concentration: XX
+                0.7% iodine povacrylex in
+                74% isopropyl alcohol.
             </p>
 
         </div>
@@ -559,12 +608,8 @@ footer {
             <h3>Comparator</h3>
 
             <p>
-                Chlorhexidine gluconate in
-                isopropyl alcohol.
-            </p>
-
-            <p>
-                Concentration: XX
+                2% chlorhexidine gluconate in
+                70% isopropyl alcohol.
             </p>
 
         </div>
@@ -574,8 +619,8 @@ footer {
             <h3>Primary Outcome</h3>
 
             <p>
-                Surgical site infection within
-                XX days following surgery.
+                Surgical site infection
+                within 90 days.
             </p>
 
         </div>
@@ -585,8 +630,8 @@ footer {
             <h3>Secondary Outcome</h3>
 
             <p>
-                Unplanned reoperation within
-                XX months following surgery.
+                Unplanned reoperation
+                within one year.
             </p>
 
         </div>
@@ -604,18 +649,21 @@ footer {
 
     <p>
 
-        The PREPARE Trial evaluated surgical site
-        infection outcomes in patients undergoing
-        operative treatment of extremity fractures.
+        The PREPARE Trial evaluated surgical
+        site infection within 90 days
+        following fracture surgery.
 
-        Findings differed between the closed
-        and open fracture populations.
+    </p>
+
+    <p>
+
+        The results differed between
+        patients with closed fractures
+        and patients with open fractures.
 
     </p>
 
     <div class="card-grid">
-
-        <!-- CLOSED FRACTURE FINDINGS -->
 
         <div class="finding-card">
 
@@ -624,36 +672,36 @@ footer {
             </span>
 
             <h3>
-                Iodine Povacrylex Demonstrated Benefit
+                Iodine Povacrylex in Alcohol
             </h3>
 
+            <div class="result-number">
+                26%
+            </div>
+
             <p>
-
-                Among patients undergoing surgery
-                for closed fractures, iodine
-                povacrylex in alcohol was associated
-                with significantly lower odds of
-                surgical site infection compared
-                with chlorhexidine gluconate
-                in alcohol.
-
+                Lower odds of surgical site
+                infection with iodine povacrylex
+                in alcohol compared with
+                chlorhexidine gluconate in alcohol.
             </p>
 
             <p>
-                Odds Ratio: XX
+                <strong>Odds Ratio:</strong>
+                0.74
             </p>
 
             <p>
-                Confidence Interval: XX
+                <strong>95% Confidence Interval:</strong>
+                0.55 to 0.99
             </p>
 
             <p>
-                P-value: XX
+                <strong>P-value:</strong>
+                0.049
             </p>
 
         </div>
-
-        <!-- OPEN FRACTURE FINDINGS -->
 
         <div class="finding-card">
 
@@ -667,25 +715,29 @@ footer {
 
             <p>
 
-                Among patients undergoing surgery
-                for open fractures, the trial
-                did not demonstrate a statistically
-                significant difference in surgical
-                site infection between the
-                antiseptic groups.
+                The trial did not demonstrate
+                a statistically significant
+                difference in surgical site
+                infection between iodine
+                povacrylex in alcohol and
+                chlorhexidine gluconate
+                in alcohol.
 
             </p>
 
             <p>
-                Odds Ratio: XX
+                <strong>Odds Ratio:</strong>
+                0.86
             </p>
 
             <p>
-                Confidence Interval: XX
+                <strong>95% Confidence Interval:</strong>
+                0.58 to 1.27
             </p>
 
             <p>
-                P-value: XX
+                <strong>P-value:</strong>
+                0.45
             </p>
 
         </div>
@@ -707,42 +759,44 @@ footer {
 
     <p>
 
-        Accurate interpretation of the PREPARE
-        findings requires understanding the
-        antiseptic formulations evaluated
-        in the trial.
+        The antiseptic formulation evaluated
+        in PREPARE is important when
+        interpreting the trial findings.
 
     </p>
 
     <div class="highlight">
 
         <h3>
-            Iodine Povacrylex Is Not Povidone-Iodine
+            Not All Iodine-Based Products Are the Same
         </h3>
 
         <p>
 
-            The iodine-based antiseptic evaluated
-            in PREPARE was iodine povacrylex
-            in alcohol.
+            The iodophor used in PREPARE
+            differs from povidone-iodine.
 
         </p>
 
         <p>
 
-            Iodine povacrylex and povidone-iodine
-            are different formulations and should
-            not be treated as interchangeable
-            when interpreting the trial findings.
+            Iodine povacrylex is a water-insoluble
+            delivery system for free iodine.
+
+            Its formulation is resistant to
+            fluid and blood and provides
+            a barrier that supports
+            surgical drape adhesion.
 
         </p>
 
         <p>
 
-            Clinical interpretation and
-            implementation should reflect
-            the specific antiseptic formulations
-            evaluated in the study.
+            Iodine povacrylex in alcohol
+            and aqueous povidone-iodine
+            should not be considered
+            interchangeable when
+            interpreting PREPARE results.
 
         </p>
 
@@ -760,31 +814,27 @@ footer {
     <p>
 
         PREPARE provides randomized evidence
-        addressing an important component of
-        surgical infection prevention in
-        orthopaedic trauma care.
+        regarding the comparative effectiveness
+        of alcohol-based surgical skin
+        antiseptic solutions in
+        orthopaedic trauma.
 
     </p>
 
     <p>
 
-        The trial findings may inform
-        institutional skin preparation protocols,
-        clinical education, and discussions
-        about evidence-based antiseptic selection.
+        The use of iodine povacrylex in alcohol
+        for skin antisepsis in closed fractures
+        aligns with the best available
+        evidence from PREPARE.
 
     </p>
 
     <p>
 
-        Translating research findings into
-        routine clinical practice requires
-        more than publication alone.
-
-        Effective dissemination involves
-        making evidence accessible,
-        understandable, and applicable
-        to clinical decision-making.
+        For open fractures, the trial did
+        not establish a clear difference
+        between the antiseptic solutions.
 
     </p>
 
@@ -794,13 +844,24 @@ footer {
 
         <p>
 
-            The PREPARE dissemination initiative
-            seeks to support awareness,
-            understanding, and appropriate
-            implementation of the trial findings
-            through educational resources,
-            research dissemination, and
-            implementation tools.
+            Publication of clinical trial
+            results does not guarantee
+            that findings reach the
+            intended target audience
+            or lead to practice change.
+
+        </p>
+
+        <p>
+
+            Dissemination and implementation
+            are distinct processes.
+
+            Active dissemination strategies
+            can help improve awareness
+            of clinical evidence and
+            support appropriate
+            implementation.
 
         </p>
 
@@ -809,7 +870,94 @@ footer {
 </section>
 
 
-<!-- SECTION 7: INVESTIGATORS -->
+<!-- SECTION 7: DISSEMINATION INITIATIVE -->
+
+<section class="content-section" id="dissemination">
+
+    <h2>PREPARE Dissemination Initiative</h2>
+
+    <p>
+
+        The PREPARE dissemination initiative
+        focuses on improving the reach
+        and implementation of the
+        PREPARE trial findings.
+
+    </p>
+
+    <p>
+
+        The initiative includes educational
+        activities, dissemination of
+        trial results, and research
+        examining awareness of PREPARE
+        and its influence on clinical practice.
+
+    </p>
+
+    <div class="card-grid">
+
+        <div class="card">
+
+            <h3>Awareness of Trial Results</h3>
+
+            <p>
+
+                Evaluating the extent to which
+                PREPARE findings have reached
+                the orthopaedic trauma community.
+
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Clinical Practice Change</h3>
+
+            <p>
+
+                Examining whether engagement
+                with PREPARE results is
+                associated with reported
+                changes in surgical
+                skin antisepsis practices.
+
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Barriers to Implementation</h3>
+
+            <p>
+
+                Understanding factors that
+                may influence adoption,
+                including product availability,
+                institutional policies,
+                safety concerns,
+                and clinical preferences.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <p style="margin-top:30px;">
+
+        Dissemination research is ongoing.
+        Additional findings and resources
+        will be added as they become available.
+
+    </p>
+
+</section>
+
+
+<!-- SECTION 8: INVESTIGATORS -->
 
 <section class="content-section" id="investigators">
 
@@ -828,47 +976,109 @@ footer {
 
         <div class="card">
 
-            <h3>Trial Leadership</h3>
+            <h3>Gerard Slobogean, MD, MPH</h3>
 
-            <p>
-                Principal Investigator: XX
+            <p class="investigator-role">
+                PREPARE Trial Leadership
             </p>
 
             <p>
-                Additional Leadership: XX
-            </p>
-
-        </div>
-
-        <div class="card">
-
-            <h3>Collaborating Institutions</h3>
-
-            <p>
-                Participating Institutions: XX
-            </p>
-
-            <p>
-                Research Network: XX
+                Principal Investigator
+                of the parent PREPARE trial.
             </p>
 
         </div>
 
         <div class="card">
 
-            <h3>Dissemination Team</h3>
+            <h3>Ashley E. Levack, MD, MAS</h3>
 
-            <p>
-                Dissemination Leadership: XX
+            <p class="investigator-role">
+                Dissemination Project Leadership
             </p>
 
             <p>
-                Research Collaborators: XX
+                Principal Investigator
+                of the PREPARE dissemination project.
+            </p>
+
+            <p>
+                Associate Professor of
+                Orthopaedic Surgery,
+                Loyola University Medical Center.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Nathan O'Hara, PhD, MHA</h3>
+
+            <p class="investigator-role">
+                Dissemination Co-Investigator
+            </p>
+
+            <p>
+                PREPARE dissemination
+                research collaborator.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Anthony Harris, MD, MPH</h3>
+
+            <p class="investigator-role">
+                Dissemination Co-Investigator
+            </p>
+
+            <p>
+                PREPARE dissemination
+                research collaborator.
             </p>
 
         </div>
 
     </div>
+
+</section>
+
+
+<!-- SECTION 9: RESEARCH COLLABORATION -->
+
+<section class="content-section" id="collaboration">
+
+    <h2>Research Collaboration</h2>
+
+    <p>
+
+        The PREPARE Trial is part of
+        the PREP-IT research program,
+        which involved collaboration
+        among participating hospitals
+        and investigators in the
+        United States, Canada, and Spain.
+
+    </p>
+
+    <p>
+
+        The broader PREP-IT program
+        enrolled 10,123 fracture patients
+        at 34 hospitals.
+
+    </p>
+
+    <p>
+
+        The PREPARE dissemination initiative
+        includes research and educational
+        activities involving
+        Loyola University Medical Center
+        and collaborating investigators.
+
+    </p>
 
 </section>
 
