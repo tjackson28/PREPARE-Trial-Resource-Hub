@@ -5,7 +5,159 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>PREPARE Trial Resource Hub</title>
+/* PCORI KEY MESSAGES */
 
+.key-message-section {
+    max-width: 1200px;
+    margin: 70px auto;
+    padding: 0 20px;
+}
+
+.key-message-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.key-message-heading h2 {
+    color: var(--navy);
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+}
+
+.key-message-heading p {
+    color: var(--text);
+    max-width: 800px;
+    margin: auto;
+}
+
+.key-message-card {
+    background: white;
+    border-radius: 16px;
+    padding: 40px;
+    border-left: 6px solid var(--blue);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+
+.key-message-label {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.key-message-card h3 {
+    color: var(--navy);
+    font-size: 1.7rem;
+    margin-bottom: 20px;
+}
+
+.key-message-card p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.key-message-source {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-top: 20px;
+}
+
+/* FEATURED EVIDENCE RESOURCES */
+
+.featured-evidence {
+    background: #eef4ff;
+    padding: 75px 20px;
+}
+
+.featured-evidence-content {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.featured-evidence h2 {
+    color: var(--navy);
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+.evidence-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.evidence-card {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.evidence-card h3 {
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+.evidence-card p {
+    margin-bottom: 20px;
+}
+
+.evidence-link {
+    display: inline-block;
+    background: var(--blue);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.evidence-link:hover {
+    background: #1d4ed8;
+}
+
+/* ANTISEPTIC CLARIFICATION */
+
+.antiseptic-notice {
+    max-width: 1150px;
+    margin: 70px auto;
+    padding: 0 20px;
+}
+
+.antiseptic-notice-box {
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-top: 5px solid var(--blue);
+    padding: 35px;
+    border-radius: 12px;
+}
+
+.antiseptic-notice h2 {
+    color: var(--navy);
+    margin-bottom: 20px;
+}
+
+.antiseptic-notice p {
+    margin-bottom: 15px;
+}
+
+@media(max-width: 768px) {
+    .key-message-card {
+        padding: 25px;
+    }
+
+    .key-message-heading h2,
+    .featured-evidence h2 {
+        font-size: 1.8rem;
+    }
+}
 <style>
 
 :root{
