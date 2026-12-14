@@ -1,383 +1,368 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Podcasts | PREPARE Trial Resource Hub</title>
-    <style>
-        :root {
-            --navy: #0f172a;
-            --blue: #2563eb;
-            --light: #f8fafc;
-            --text: #334155;
-            --white: #ffffff;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Podcasts & Webinars | PREPARE Resource Hub</title>
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<style>
+:root {
+    --navy: #0f172a;
+    --blue: #2563eb;
+    --light: #f8fafc;
+    --text: #334155;
+}
 
-        body {
-            font-family: 'Segoe UI', sans-serif;
-            background: var(--light);
-            color: var(--text);
-            line-height: 1.6;
-        }
+* {
+    box-sizing: border-box;
+}
 
-        .navbar {
-            background: white;
-            padding: 18px 40px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 20px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-        }
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--light);
+    color: var(--text);
+    line-height: 1.7;
+}
 
-        .nav-logo {
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--navy);
-            text-decoration: none;
-        }
+/* NAVIGATION */
 
-        .nav-links {
-            display: flex;
-            gap: 22px;
-            flex-wrap: wrap;
-        }
+.navbar {
+    background: white;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
 
-        .nav-links a {
-            text-decoration: none;
-            color: var(--text);
-            font-weight: 500;
-            font-size: 0.9rem;
-        }
+.nav-logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--navy);
+    text-decoration: none;
+}
 
-        .nav-links a:hover,
-        .nav-links a.active {
-            color: var(--blue);
-        }
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
 
-        .hero {
-            background: linear-gradient(rgba(15,23,42,0.78), rgba(15,23,42,0.78)), #0f172a;
-            color: white;
-            padding: 75px 25px;
-        }
+.nav-links a {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 500;
+    font-size: 0.9rem;
+}
 
-        .hero-content {
-            max-width: 1200px;
-            margin: auto;
-        }
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--blue);
+}
 
-        .eyebrow {
-            display: inline-block;
-            padding: 7px 14px;
-            background: rgba(255,255,255,0.15);
-            border-radius: 25px;
-            margin-bottom: 18px;
-            font-size: 0.9rem;
-        }
+/* HEADER */
 
-        .hero h1 {
-            font-size: clamp(2.4rem, 5vw, 3.5rem);
-            line-height: 1.1;
-            margin-bottom: 18px;
-        }
+.page-header {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: white;
+    padding: 85px 30px;
+}
 
-        .hero p {
-            max-width: 760px;
-            font-size: 1.1rem;
-            opacity: 0.92;
-        }
-
-        .section {
-            max-width: 1200px;
-            margin: auto;
-            padding: 55px 20px 70px;
-        }
-
-        .section-heading {
-            margin-bottom: 28px;
-        }
-
-        .section-heading h2 {
-            color: var(--navy);
-            font-size: 2rem;
-            margin-bottom: 8px;
-        }
-
-        .section-heading p {
-            max-width: 800px;
-        }
-
-        .podcast-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
-            gap: 24px;
-        }
-
-        .podcast-card {
-            background: var(--white);
-            border-radius: 14px;
-            overflow: hidden;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.07);
-            display: flex;
-            flex-direction: column;
-            min-height: 100%;
-        }
-
-        .podcast-art {
-            min-height: 175px;
-            background: linear-gradient(135deg, #0f172a, #1e40af);
-            color: white;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            padding: 24px;
-        }
-
-        .podcast-art .microphone {
-            font-size: 2.5rem;
-            margin-bottom: 8px;
-        }
-
-        .podcast-art span:last-child {
-            font-size: 0.85rem;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            opacity: 0.85;
-        }
-
-        .podcast-content {
-            padding: 24px;
-            display: flex;
-            flex-direction: column;
-            flex: 1;
-        }
-
-        .format-label {
-            display: inline-block;
-            align-self: flex-start;
-            background: #eff6ff;
-            color: #1d4ed8;
-            padding: 5px 10px;
-            border-radius: 20px;
-            font-size: 0.78rem;
-            font-weight: 700;
-            margin-bottom: 13px;
-        }
-
-        .podcast-content h3 {
-            color: var(--navy);
-            font-size: 1.2rem;
-            margin-bottom: 10px;
-        }
-
-        .podcast-content p {
-            margin-bottom: 18px;
-            flex: 1;
-        }
-
-        .placeholder-note {
-            border-top: 1px solid #e2e8f0;
-            padding-top: 14px;
-            color: #64748b;
-            font-size: 0.88rem;
-        }
-
-        footer {
-            background: var(--navy);
-            color: white;
-            text-align: center;
-            padding: 32px 20px;
-            margin-top: 10px;
-        }
-
-        @media (max-width: 900px) {
-            .navbar {
-                flex-direction: column;
-                padding: 15px 20px;
-            }
-            .nav-links {
-                justify-content: center;
-                gap: 12px;
-            }
-        }
-/* PODCAST RESOURCE CARDS */
-
-.podcast-library {
+.header-content {
     max-width: 1150px;
-    margin: 60px auto;
-    padding: 0 20px;
+    margin: auto;
 }
 
-.podcast-library h2 {
-    color: #0f172a;
+.page-header h1 {
+    font-size: clamp(2.4rem, 5vw, 3.7rem);
+    margin: 0 0 15px;
+}
+
+.page-header p {
+    max-width: 800px;
+    font-size: 1.15rem;
+}
+
+/* CONTENT */
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 65px 25px;
+}
+
+.content-section {
+    margin-bottom: 75px;
+}
+
+.content-section h2 {
+    color: var(--navy);
     font-size: 2rem;
-    margin-bottom: 25px;
+    margin-bottom: 15px;
 }
 
-.podcast-grid {
+.section-description {
+    max-width: 850px;
+    margin-bottom: 30px;
+}
+
+/* RESOURCE CARDS */
+
+.media-grid {
     display: grid;
-    grid-template-columns:
-        repeat(auto-fit, minmax(270px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
     gap: 25px;
 }
 
-.podcast-card {
+.media-card {
     background: white;
     padding: 30px;
     border-radius: 14px;
     border: 1px solid #e2e8f0;
     box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
 }
 
-.podcast-card h3 {
-    color: #0f172a;
-    margin-bottom: 15px;
+.media-card h3 {
+    color: var(--navy);
+    font-size: 1.35rem;
+    line-height: 1.4;
+    margin: 0 0 15px;
 }
 
-.podcast-card p {
-    margin-bottom: 15px;
-    line-height: 1.7;
+.media-card p {
+    margin: 0 0 15px;
 }
 
-.podcast-label {
+.media-label {
     display: inline-block;
+    align-self: flex-start;
     background: #dbeafe;
     color: #1d4ed8;
     padding: 6px 12px;
     border-radius: 20px;
     font-size: 0.8rem;
     font-weight: 600;
-    margin-bottom: 18px;
+    margin-bottom: 20px;
 }
 
-.podcast-button {
+.media-button {
     display: inline-block;
-    background: #2563eb;
+    align-self: flex-start;
+    background: var(--blue);
     color: white;
     padding: 12px 20px;
     border-radius: 8px;
     text-decoration: none;
     font-weight: 600;
+    margin-top: auto;
 }
 
-.podcast-button:hover {
+.media-button:hover {
     background: #1d4ed8;
 }
 
+/* FOOTER */
+
+footer {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+@media(max-width: 900px) {
+    .navbar {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .page-header {
+        padding: 65px 25px;
+    }
+}
+
 @media(max-width: 600px) {
-    .podcast-grid {
+    .container {
+        padding: 45px 18px;
+    }
+
+    .media-grid {
         grid-template-columns: 1fr;
     }
 }
-    </style>
+</style>
 </head>
+
 <body>
-    <nav class="navbar">
-        <a href="index.html" class="nav-logo">PREPARE</a>
-        <div class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="about.html">About PREPARE</a>
-            <a href="publications.html">Publications</a>
-            <a href="resources.html">Educational Resources</a>
-            <a href="podcast.html" class="active" aria-current="page">Podcast</a>
-            <a href="dissemination.html">Dissemination Research</a>
-            <a href="index.html#contact">Contact</a>
-        </div>
-    </nav>
 
-    <header class="hero">
-        <div class="hero-content">
-            <div class="eyebrow">PREPARE Trial Resource Hub</div>
-            <h1>Podcast</h1>
+<!-- NAVIGATION -->
+
+<nav class="navbar">
+
+    <a href="index.html" class="nav-logo">PREPARE</a>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About PREPARE</a>
+        <a href="publications.html">Publications</a>
+        <a href="resources.html">Educational Resources</a>
+        <a href="podcast.html" class="active">Podcasts &amp; Webinars</a>
+        <a href="dissemination.html">Dissemination Research</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+</nav>
+
+<!-- HEADER -->
+
+<section class="page-header">
+
+    <div class="header-content">
+
+        <h1>Podcasts &amp; Webinars</h1>
+
+        <p>
+            Explore conversations, educational discussions,
+            and recorded presentations related to the
+            PREPARE Trial, PREP-IT program, and
+            fracture-related infection prevention.
+        </p>
+
+    </div>
+
+</section>
+
+<main class="container">
+
+<!-- PODCASTS -->
+
+<section class="content-section">
+
+    <h2>Podcasts</h2>
+
+    <p class="section-description">
+        Listen to discussions about surgical skin antisepsis,
+        clinical trial evidence, and infection prevention
+        in orthopaedic trauma.
+    </p>
+
+    <div class="media-grid">
+
+        <article class="media-card">
+
+            <span class="media-label">OTA Podcast</span>
+
+            <h3>
+                How to Reduce SSIs:
+                What Every Resident (and Attending)
+                Should Know About the PREP-IT Trials
+            </h3>
+
             <p>
-                Explore conversations and discussions related to the PREPARE Trial,
-                its findings, and their relevance to clinical practice.
+                <strong>Speakers:</strong>
+                Ashley Levack and Gerard Slobogean
             </p>
-        </div>
-    </header>
 
-    <main class="section">
-        <div class="section-heading">
-            <h2>Featured Podcasts</h2>
             <p>
-                Listen to discussions featuring perspectives on the PREPARE Trial
-                and its clinical and research implications. Podcast details and
-                listening options will be added as episodes are prepared for the hub.
+                <strong>Published:</strong>
+                April 8, 2025
             </p>
-        </div>
 
-        <div class="podcast-grid">
-            <article class="podcast-card">
-                <div class="podcast-art" aria-hidden="true">
-                    <span class="microphone">🎙️</span>
-                    <strong>PREPARE</strong>
-                    <span>Podcast 01</span>
-                </div>
-                <div class="podcast-content">
-                    <span class="format-label">YouTube</span>
-                    <h3>Podcast Episode 1</h3>
-                    <p>A brief description of this episode will be added here.</p>
-                    <div class="placeholder-note">YouTube video link coming soon.</div>
-                </div>
-            </article>
+            <p>
+                A discussion of surgical site infection
+                prevention and findings from the
+                PREP-IT research program.
+            </p>
 
-            <article class="podcast-card">
-                <div class="podcast-art" aria-hidden="true">
-                    <span class="microphone">🎙️</span>
-                    <strong>PREPARE</strong>
-                    <span>Podcast 02</span>
-                </div>
-                <div class="podcast-content">
-                    <span class="format-label">YouTube</span>
-                    <h3>Podcast Episode 2</h3>
-                    <p>A brief description of this episode will be added here.</p>
-                    <div class="placeholder-note">YouTube video link coming soon.</div>
-                </div>
-            </article>
+            <a
+                href="https://podcasts.apple.com/us/podcast/how-to-reduce-ssis-what-every-resident-and-attending/id1505387332?i=1000702665769"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="media-button"
+            >
+                Listen to Podcast
+            </a>
 
-            <article class="podcast-card">
-                <div class="podcast-art" aria-hidden="true">
-                    <span class="microphone">🎧</span>
-                    <strong>PREPARE</strong>
-                    <span>Podcast 03</span>
-                </div>
-                <div class="podcast-content">
-                    <span class="format-label">Audio</span>
-                    <h3>Podcast Episode 3</h3>
-                    <p>A brief description of this episode will be added here.</p>
-                    <div class="placeholder-note">Audio player will be added here.</div>
-                </div>
-            </article>
+        </article>
 
-            <article class="podcast-card">
-                <div class="podcast-art" aria-hidden="true">
-                    <span class="microphone">🎧</span>
-                    <strong>PREPARE</strong>
-                    <span>Podcast 04</span>
-                </div>
-                <div class="podcast-content">
-                    <span class="format-label">Audio</span>
-                    <h3>Podcast Episode 4</h3>
-                    <p>A brief description of this episode will be added here.</p>
-                    <div class="placeholder-note">Audio player will be added here.</div>
-                </div>
-            </article>
-        </div>
-    </main>
+    </div>
 
-    <footer id="contact">
-        PREPARE Trial Resource Hub
-    </footer>
+</section>
+
+<!-- WEBINARS -->
+
+<section class="content-section">
+
+    <h2>Webinars &amp; Journal Clubs</h2>
+
+    <p class="section-description">
+        Recorded educational discussions exploring
+        fracture-related infection prevention,
+        clinical research, and evidence-informed practice.
+    </p>
+
+    <div class="media-grid">
+
+        <article class="media-card">
+
+            <span class="media-label">
+                AO Trauma Journal Club
+            </span>
+
+            <h3>
+                Fracture Related Infection
+                Prevention &amp; Management
+            </h3>
+
+            <p>
+                <strong>Presenter:</strong>
+                Ashley Levack
+            </p>
+
+            <p>
+                <strong>Date:</strong>
+                May 19, 2026
+            </p>
+
+            <p>
+                Educational discussion focused on
+                fracture-related infection prevention
+                and management.
+            </p>
+
+            <a
+                href="https://www.youtube.com/watch?v=cD6ao-86kUM&t=193s"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="media-button"
+            >
+                Watch Webinar
+            </a>
+
+        </article>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <p>PREPARE Trial Resource Hub</p>
+    <p>Research Dissemination Initiative</p>
+</footer>
+
 </body>
 </html>
