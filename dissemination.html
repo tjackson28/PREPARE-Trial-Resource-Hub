@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Dissemination Activities | PREPARE Resource Hub</title>
+
+<style>
+
+:root {
+    --navy: #0f172a;
+    --blue: #2563eb;
+    --light: #f8fafc;
+    --text: #334155;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--light);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    background: white;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--navy);
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--blue);
+}
+
+/* HEADER */
+
+.page-header {
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e3a8a
+    );
+
+    color: white;
+    padding: 85px 30px;
+}
+
+.header-content {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.page-header h1 {
+    font-size: clamp(2.4rem, 5vw, 3.7rem);
+    margin-bottom: 15px;
+}
+
+.page-header p {
+    max-width: 800px;
+    font-size: 1.15rem;
+}
+
+/* CONTENT */
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 65px 25px;
+}
+
+.content-section {
+    margin-bottom: 75px;
+}
+
+.content-section h2 {
+    color: var(--navy);
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.content-section p {
+    max-width: 900px;
+    margin-bottom: 20px;
+}
+
+/* ACTIVITY CARDS */
+
+.activity-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(270px, 1fr));
+    gap: 25px;
+}
+
+.activity-card {
+    background: white;
+    border-radius: 14px;
+    padding: 30px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.activity-card h3 {
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+.activity-card p {
+    margin-bottom: 12px;
+}
+
+.activity-type {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.activity-link {
+    display: inline-block;
+    background: var(--blue);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+/* INFORMATION BOX */
+
+.info-box {
+    background: #eaf2ff;
+    padding: 35px;
+    border-radius: 12px;
+    border-left: 5px solid var(--blue);
+}
+
+.info-box h3 {
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* MOBILE */
+
+@media(max-width: 900px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .page-header {
+        padding: 65px 25px;
+    }
+
+}
+
+@media(max-width: 600px) {
+
+    .container {
+        padding: 45px 18px;
+    }
+
+    .activity-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav class="navbar">
+
+    <a href="index.html" class="nav-logo">
+        PREPARE
+    </a>
+
+    <div class="nav-links">
+
+        <a href="index.html">Home</a>
+
+        <a href="about.html">About PREPARE</a>
+
+        <a href="publications.html">Publications</a>
+
+        <a href="resources.html">
+            Educational Resources
+        </a>
+
+        <a href="podcast.html">Podcasts</a>
+
+        <a href="dissemination.html" class="active">
+            Dissemination Research
+        </a>
+
+        <a href="index.html#contact">Contact</a>
+
+    </div>
+
+</nav>
+
+<!-- HEADER -->
+
+<section class="page-header">
+
+    <div class="header-content">
+
+        <h1>Dissemination Research &amp; Activities</h1>
+
+        <p>
+            Documenting efforts to communicate
+            PREPARE findings, engage clinical
+            audiences, and support evidence-informed
+            surgical skin antisepsis practices.
+        </p>
+
+    </div>
+
+</section>
+
+<main class="container">
+
+<!-- OVERVIEW -->
+
+<section class="content-section">
+
+    <h2>About the Dissemination Initiative</h2>
+
+    <p>
+        The PREPARE dissemination initiative,
+        led by Ashley Levack, MD, MAS,
+        focuses on communicating findings
+        from the PREPARE Trial to relevant
+        clinical audiences.
+    </p>
+
+    <p>
+        Dissemination activities include
+        scientific publications,
+        conference presentations,
+        educational webinars,
+        podcasts, professional outreach,
+        and research examining engagement
+        with PREPARE findings.
+    </p>
+
+</section>
+
+
+<!-- CONFERENCES -->
+
+<section class="content-section">
+
+    <h2>Academic Presentations and Conferences</h2>
+
+    <div class="activity-grid">
+
+        <article class="activity-card">
+
+            <span class="activity-type">
+                Symposium
+            </span>
+
+            <h3>
+                Preventing Fracture-Related Infection:
+                Turning Evidence into Impact
+            </h3>
+
+            <p>
+                <strong>Presenter:</strong>
+                Ashley Levack
+            </p>
+
+            <p>
+                <strong>Venue:</strong>
+                MSIS Symposium
+            </p>
+
+            <p>
+                <strong>Date:</strong>
+                August 2025
+            </p>
+
+        </article>
+
+
+        <article class="activity-card">
+
+            <span class="activity-type">
+                Conference Presentation
+            </span>
+
+            <h3>
+                Papers You Should Know About:
+                This RCT Changed My Practice
+            </h3>
+
+            <p>
+                <strong>Topic:</strong>
+                PREP-IT
+            </p>
+
+            <p>
+                <strong>Presenter:</strong>
+                Ashley Levack
+            </p>
+
+            <p>
+                <strong>Venue:</strong>
+                OTA Specialty Day at AAOS
+            </p>
+
+            <p>
+                <strong>Date:</strong>
+                March 6, 2026
+            </p>
+
+        </article>
+
+
+        <article class="activity-card">
+
+            <span class="activity-type">
+                Grand Rounds
+            </span>
+
+            <h3>
+                Beyond Publication:
+                Active Dissemination of
+                Clinical Trial Results
+            </h3>
+
+            <p>
+                <strong>Presenter:</strong>
+                Ashley Levack
+            </p>
+
+            <p>
+                <strong>Venue:</strong>
+                Loyola Grand Rounds
+            </p>
+
+            <p>
+                <strong>Date:</strong>
+                April 17, 2025
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- DIGITAL DISSEMINATION -->
+
+<section class="content-section">
+
+    <h2>Digital Dissemination</h2>
+
+    <div class="activity-grid">
+
+        <article class="activity-card">
+
+            <span class="activity-type">
+                Podcast
+            </span>
+
+            <h3>
+                How to Reduce SSIs:
+                What Every Resident (and Attending)
+                Should Know About the PREP-IT Trials
+            </h3>
+
+            <p>
+                Ashley Levack and Gerard Slobogean
+            </p>
+
+            <p>
+                OTA Podcast, April 8, 2025.
+            </p>
+
+            <a
+                href="https://podcasts.apple.com/us/podcast/how-to-reduce-ssis-what-every-resident-and-attending/id1505387332?i=1000702665769"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="activity-link"
+            >
+                Listen to Podcast
+            </a>
+
+        </article>
+
+
+        <article class="activity-card">
+
+            <span class="activity-type">
+                Webinar
+            </span>
+
+            <h3>
+                AO Trauma NA Journal Club:
+                Fracture Related Infection
+                Prevention &amp; Management
+            </h3>
+
+            <p>
+                Ashley Levack
+            </p>
+
+            <p>
+                May 19, 2026.
+            </p>
+
+            <a
+                href="https://www.youtube.com/watch?v=cD6ao-86kUM&t=193s"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="activity-link"
+            >
+                Watch Webinar
+            </a>
+
+        </article>
+
+
+        <article class="activity-card">
+
+            <span class="activity-type">
+                Educational Article
+            </span>
+
+            <h3>
+                Diagnose, Treat, Prevent:
+                How Early Action May Reduce
+                Fracture-Related Infections
+            </h3>
+
+            <p>
+                Ashley Levack
+            </p>
+
+            <p>
+                Healio Ortho Today,
+                May 6, 2026.
+            </p>
+
+            <a
+                href="https://www.healio.com/news/orthopedics/20260506/diagnose-treat-prevent-how-early-action-may-reduce-fracturerelated-infections"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="activity-link"
+            >
+                Read Article
+            </a>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- PROFESSIONAL OUTREACH -->
+
+<section class="content-section">
+
+    <h2>Professional Outreach</h2>
+
+    <div class="info-box">
+
+        <h3>
+            Engagement with Clinical
+            and Professional Communities
+        </h3>
+
+        <p>
+            Dissemination activities have included
+            outreach to professional networks,
+            professional societies,
+            and residency program leadership.
+        </p>
+
+        <p>
+            These efforts support communication
+            of PREPARE findings to clinicians,
+            researchers, and trainees.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ONGOING RESEARCH -->
+
+<section class="content-section">
+
+    <h2>Ongoing Dissemination Research</h2>
+
+    <div class="info-box">
+
+        <h3>
+            Evaluating Dissemination and
+            Implementation
+        </h3>
+
+        <p>
+            Ongoing research is examining
+            awareness of PREPARE findings,
+            engagement with dissemination
+            activities, reported changes
+            in clinical practice, and
+            barriers to implementation.
+        </p>
+
+        <p>
+            Additional findings will be
+            shared as analyses are finalized
+            and approved for public dissemination.
+        </p>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+
+    <p>PREPARE Trial Resource Hub</p>
+
+    <p>Research Dissemination Initiative</p>
+
+</footer>
+
+</body>
+</html>
