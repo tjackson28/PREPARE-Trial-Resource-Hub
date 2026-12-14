@@ -1,95 +1,90 @@
-<!-- INVESTIGATORS AND COLLABORATORS -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<section class="content-section" id="investigators">
+<title>About PREPARE | PREPARE Resource Hub</title>
 
-    <h2>Investigators and Collaborators</h2>
+<style>
+:root {
+    --navy: #0f172a;
+    --blue: #2563eb;
+    --light: #f8fafc;
+    --text: #334155;
+    --white: #ffffff;
+    --border: #e2e8f0;
+}
 
-    <p>
-        The PREPARE Trial and its dissemination initiative
-        involves collaboration among investigators,
-        research teams, and academic institutions.
-    </p>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-    <h3 style="margin-top:40px; color:#0f172a;">
-        PREPARE Trial Leadership
-    </h3>
+html {
+    scroll-behavior: smooth;
+}
 
-    <div class="card-grid">
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--light);
+    color: var(--text);
+    line-height: 1.7;
+}
 
-        <div class="card">
+/* NAVIGATION */
 
-            <h3>Gerard P. Slobogean, MD, MPH</h3>
+.navbar {
+    background: white;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
 
-            <p class="investigator-role">
-                PREPARE Trial Principal Investigator
-            </p>
+.nav-logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--navy);
+    text-decoration: none;
+}
 
-            <p>
-                University of California, Irvine
-            </p>
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
 
-        </div>
+.nav-links a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
 
-    </div>
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--blue);
+}
 
-    <h3 style="margin-top:50px; color:#0f172a;">
-        PREPARE Dissemination Project
-    </h3>
+/* PAGE HEADER */
 
-    <p>
-        Disseminating New Skin Antisepsis Evidence
-        to Decrease Infections in Extremity
-        Fracture Surgery.
-    </p>
+.page-header {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: white;
+    padding: 90px 30px;
+}
 
-    <div class="card-grid">
+.header-content {
+    max-width: 1150px;
+    margin: auto;
+}
 
-        <div class="card">
-
-            <h3>Ashley E. Levack, MD, MAS</h3>
-
-            <p class="investigator-role">
-                Principal Investigator
-            </p>
-
-            <p>
-                Loyola University Medical Center
-            </p>
-
-        </div>
-
-        <div class="card">
-
-            <h3>Nathan N. O'Hara, PhD, MHA</h3>
-
-            <p class="investigator-role">
-                Co-Investigator
-            </p>
-
-            <p>
-                University of California, Irvine
-            </p>
-
-        </div>
-
-        <div class="card">
-
-            <h3>Anthony D. Harris, MD, MPH</h3>
-
-            <p class="investigator-role">
-                Co-Investigator
-            </p>
-
-            <p>
-                University of Maryland School of Medicine
-            </p>
-
-        </div>
-
-    </div>
-
-    <a href="contact.html" class="button">
-        Contact the Dissemination Team
-    </a>
-
-</section>
+.page-header h1 {
+    font-size: 
