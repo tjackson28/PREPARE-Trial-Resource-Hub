@@ -211,6 +211,75 @@
                 gap: 12px;
             }
         }
+/* PODCAST RESOURCE CARDS */
+
+.podcast-library {
+    max-width: 1150px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.podcast-library h2 {
+    color: #0f172a;
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+.podcast-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(270px, 1fr));
+    gap: 25px;
+}
+
+.podcast-card {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.podcast-card h3 {
+    color: #0f172a;
+    margin-bottom: 15px;
+}
+
+.podcast-card p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+.podcast-label {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.podcast-button {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.podcast-button:hover {
+    background: #1d4ed8;
+}
+
+@media(max-width: 600px) {
+    .podcast-grid {
+        grid-template-columns: 1fr;
+    }
+}
     </style>
 </head>
 <body>
@@ -220,9 +289,9 @@
             <a href="index.html">Home</a>
             <a href="about.html">About PREPARE</a>
             <a href="publications.html">Publications</a>
-            <a href="index.html#resources">Educational Resources</a>
+            <a href="resources.html">Educational Resources</a>
             <a href="podcast.html" class="active" aria-current="page">Podcast</a>
-            <a href="index.html#resources">Dissemination Research</a>
+            <a href="dissemination.html">Dissemination Research</a>
             <a href="index.html#contact">Contact</a>
         </div>
     </nav>
