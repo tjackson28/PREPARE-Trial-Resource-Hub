@@ -532,7 +532,56 @@ footer {
     }
 
 }
+/* SUPPORTING SCIENTIFIC MESSAGES */
 
+.supporting-messages {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.supporting-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 35px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.supporting-label {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.supporting-card h3 {
+    color: #0f172a;
+    font-size: 1.4rem;
+    line-height: 1.4;
+    margin-bottom: 18px;
+}
+
+.supporting-card p {
+    margin-bottom: 18px;
+    line-height: 1.75;
+}
+
+@media(max-width: 768px) {
+    .supporting-messages {
+        grid-template-columns: 1fr;
+    }
+
+    .supporting-card {
+        padding: 25px;
+    }
+}
+   
 </style>
 
 </head>
@@ -676,7 +725,7 @@ footer {
         <div class="key-card">
 
             <span class="key-label">
-                PCORI-Approved Key Message
+                 Key Messages
             </span>
 
             <h3>
@@ -714,6 +763,85 @@ footer {
 
         </div>
 
+       <!-- SUPPORTING SCIENTIFIC MESSAGES -->
+
+<div class="supporting-messages">
+
+    <!-- EVIDENCE INTERPRETATION -->
+
+    <article class="supporting-card">
+
+        <span class="supporting-label">
+            Evidence Interpretation
+        </span>
+
+        <h3>
+            Understanding the Strength
+            of the Evidence
+        </h3>
+
+        <p>
+            PREPARE provides evidence from
+            a large randomized trial evaluating
+            surgical skin antisepsis in
+            orthopaedic fracture surgery.
+        </p>
+
+        <p>
+            A plausible biological explanation
+            for the observed findings involves
+            the water-insoluble polymer of
+            iodine povacrylex, which may
+            contribute to prolonged antiseptic
+            activity and improved surgical
+            drape adherence.
+        </p>
+
+        <a
+            href="about.html#evidence"
+            class="text-link"
+        >
+            Explore the Supporting Evidence &rarr;
+        </a>
+
+    </article>
+
+
+    <!-- ANTISEPTIC FORMULATIONS -->
+
+    <article class="supporting-card">
+
+        <span class="supporting-label">
+            Clinical Interpretation
+        </span>
+
+        <h3>
+            Antiseptic Formulations Matter
+        </h3>
+
+        <p>
+            Iodine povacrylex and povidone-iodine
+            are distinct antiseptic formulations.
+        </p>
+
+        <p>
+            Confusing these products could lead
+            to changes in clinical practice
+            that are not supported by
+            the PREPARE trial evidence.
+        </p>
+
+        <a
+            href="about.html#evidence"
+            class="text-link"
+        >
+            Learn About the Formulations &rarr;
+        </a>
+
+    </article>
+
+</div>
+       
     </div>
 
 </section>
@@ -787,29 +915,28 @@ footer {
 
         </div>
 
-        <div class="evidence-note">
-
-            <h3>
-                Not All Iodine-Based Antiseptics
-                Are the Same
-            </h3>
-
-            <p>
-                Iodine povacrylex and povidone-iodine
-                are different antiseptic formulations.
-                Findings from PREPARE should not be
-                interpreted as evidence that these
-                products are interchangeable.
-            </p>
-
-            <a
-                href="about.html#evidence"
-                class="text-link"
-            >
-                Learn More About the Evidence &rarr;
-            </a>
-
-        </div>
+      <div class="evidence-note">
+      
+          <h3>
+              Interpreting PREP-IT Findings
+          </h3>
+      
+          <p>
+              PREPARE and A-PREP evaluated different
+              antiseptic formulations and patient
+              populations. Their findings should
+              be interpreted within the context
+              of each trial's design and interventions.
+          </p>
+      
+          <a
+              href="about.html"
+              class="text-link"
+          >
+              Learn More About PREPARE &rarr;
+          </a>
+      
+      </div>
 
     </div>
 
@@ -1056,9 +1183,27 @@ footer {
 
 <footer>
 
-    <p>PREPARE Trial Resource Hub</p>
+    <p>
+        PREPARE Trial Resource Hub
+    </p>
 
-    <p>Research Dissemination Initiative</p>
+    <p>
+        Research Dissemination Initiative
+    </p>
+
+    <p style="
+        font-size:0.85rem;
+        opacity:0.75;
+        margin-top:15px;
+        max-width:850px;
+        margin-left:auto;
+        margin-right:auto;
+    ">
+        The PREPARE Trial and its dissemination
+        initiative have received funding
+        from the Patient-Centered Outcomes
+        Research Institute (PCORI).
+    </p>
 
 </footer>
 
