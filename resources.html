@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Educational Resources | PREPARE Resource Hub</title>
+
+<style>
+
+:root {
+    --navy: #0f172a;
+    --blue: #2563eb;
+    --light: #f8fafc;
+    --text: #334155;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--light);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    background: white;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--navy);
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--blue);
+}
+
+/* HEADER */
+
+.page-header {
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e3a8a
+    );
+
+    color: white;
+    padding: 85px 30px;
+}
+
+.header-content {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.page-header h1 {
+    font-size: clamp(2.4rem, 5vw, 3.7rem);
+    margin-bottom: 15px;
+}
+
+.page-header p {
+    max-width: 800px;
+    font-size: 1.15rem;
+}
+
+/* MAIN */
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 65px 25px;
+}
+
+.content-section {
+    margin-bottom: 75px;
+}
+
+.content-section h2 {
+    color: var(--navy);
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    max-width: 850px;
+    margin-bottom: 30px;
+}
+
+/* RESOURCE CARDS */
+
+.resource-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.resource-card {
+    background: white;
+    border-radius: 14px;
+    padding: 30px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.resource-card h3 {
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+.resource-card p {
+    margin-bottom: 18px;
+}
+
+.resource-type {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.resource-button {
+    display: inline-block;
+    background: var(--blue);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.resource-button:hover {
+    background: #1d4ed8;
+}
+
+/* NOTICE */
+
+.notice {
+    background: #eaf2ff;
+    border-left: 5px solid var(--blue);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.notice h3 {
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--navy);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* MOBILE */
+
+@media(max-width: 900px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .page-header {
+        padding: 65px 25px;
+    }
+
+}
+
+@media(max-width: 600px) {
+
+    .container {
+        padding: 45px 18px;
+    }
+
+    .resource-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav class="navbar">
+
+    <a href="index.html" class="nav-logo">
+        PREPARE
+    </a>
+
+    <div class="nav-links">
+
+        <a href="index.html">Home</a>
+
+        <a href="about.html">About PREPARE</a>
+
+        <a href="publications.html">Publications</a>
+
+        <a href="resources.html" class="active">
+            Educational Resources
+        </a>
+
+        <a href="podcast.html">Podcasts</a>
+
+        <a href="dissemination.html">
+            Dissemination Research
+        </a>
+
+        <a href="index.html#contact">Contact</a>
+
+    </div>
+
+</nav>
+
+<!-- HEADER -->
+
+<section class="page-header">
+
+    <div class="header-content">
+
+        <h1>Educational Resources</h1>
+
+        <p>
+            Evidence summaries, educational materials,
+            presentations, and multimedia resources
+            supporting dissemination of PREPARE findings.
+        </p>
+
+    </div>
+
+</section>
+
+<main class="container">
+
+<!-- PCORI RESOURCES -->
+
+<section class="content-section">
+
+    <h2>PCORI Evidence Resources</h2>
+
+    <p class="section-description">
+        Access evidence summaries and clinician-focused
+        resources related to surgical skin antisepsis.
+    </p>
+
+    <div class="resource-grid">
+
+        <article class="resource-card">
+
+            <span class="resource-type">
+                Evidence Summary
+            </span>
+
+            <h3>PCORI Evidence Summary</h3>
+
+            <p>
+                Access the PCORI evidence summary
+                and related information.
+            </p>
+
+            <a
+                href="https://pcori.me/4rGkHkj"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="resource-button"
+            >
+                View Resource
+            </a>
+
+        </article>
+
+
+        <article class="resource-card">
+
+            <span class="resource-type">
+                Clinician Resource
+            </span>
+
+            <h3>Clinician Evidence Summary</h3>
+
+            <p>
+                A clinician-focused summary
+                of the available evidence.
+            </p>
+
+            <a
+                href="https://pcori.me/4lEubLv"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="resource-button"
+            >
+                Read Summary
+            </a>
+
+        </article>
+
+
+        <article class="resource-card">
+
+            <span class="resource-type">
+                PDF Resource
+            </span>
+
+            <h3>Clinician Evidence Summary PDF</h3>
+
+            <p>
+                Access the clinician evidence
+                summary in PDF format.
+            </p>
+
+            <a
+                href="https://pcori.me/47fXfmK"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="resource-button"
+            >
+                View PDF
+            </a>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- WEBINARS -->
+
+<section class="content-section">
+
+    <h2>Webinars and Journal Clubs</h2>
+
+    <p class="section-description">
+        Educational discussions related to
+        fracture-related infection prevention
+        and orthopaedic trauma research.
+    </p>
+
+    <div class="resource-grid">
+
+        <article class="resource-card">
+
+            <span class="resource-type">
+                Webinar
+            </span>
+
+            <h3>
+                AO Trauma NA Journal Club:
+                Fracture Related Infection
+                Prevention &amp; Management
+            </h3>
+
+            <p>
+                Educational journal club
+                featuring Dr. Ashley Levack.
+            </p>
+
+            <a
+                href="https://www.youtube.com/watch?v=cD6ao-86kUM&t=193s"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="resource-button"
+            >
+                Watch Webinar
+            </a>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- PRESENTATIONS -->
+
+<section class="content-section">
+
+    <h2>Conference Presentations</h2>
+
+    <p class="section-description">
+        Selected educational presentations
+        documented in the PREPARE dissemination
+        activity log.
+    </p>
+
+    <div class="resource-grid">
+
+        <article class="resource-card">
+
+            <span class="resource-type">
+                Conference Presentation
+            </span>
+
+            <h3>
+                Preventing Fracture-Related Infection:
+                Turning Evidence into Impact
+            </h3>
+
+            <p>
+                Presenter: Ashley Levack
+            </p>
+
+            <p>
+                MSIS Symposium, August 2025.
+            </p>
+
+            <p>
+                Presentation materials are not
+                currently available for download.
+            </p>
+
+        </article>
+
+
+        <article class="resource-card">
+
+            <span class="resource-type">
+                Grand Rounds
+            </span>
+
+            <h3>
+                Beyond Publication:
+                Active Dissemination of
+                Clinical Trial Results
+            </h3>
+
+            <p>
+                Presenter: Ashley Levack
+            </p>
+
+            <p>
+                Loyola Grand Rounds,
+                April 17, 2025.
+            </p>
+
+            <p>
+                Presentation materials are not
+                currently available for download.
+            </p>
+
+        </article>
+
+
+        <article class="resource-card">
+
+            <span class="resource-type">
+                Conference Presentation
+            </span>
+
+            <h3>
+                Papers You Should Know About:
+                This RCT Changed My Practice
+            </h3>
+
+            <p>
+                PREP-IT presentation.
+            </p>
+
+            <p>
+                Presenter: Ashley Levack
+            </p>
+
+            <p>
+                OTA Specialty Day at AAOS,
+                March 6, 2026.
+            </p>
+
+            <p>
+                Presentation materials are not
+                currently available for download.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ADDITIONAL RESOURCES -->
+
+<section class="content-section">
+
+    <h2>Additional Educational Materials</h2>
+
+    <div class="notice">
+
+        <h3>Resources in Development</h3>
+
+        <p>
+            Additional educational materials,
+            infographics, presentations,
+            and dissemination resources
+            will be added as they become
+            available for public distribution.
+        </p>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+
+    <p>PREPARE Trial Resource Hub</p>
+
+    <p>Research Dissemination Initiative</p>
+
+</footer>
+
+</body>
+</html>
