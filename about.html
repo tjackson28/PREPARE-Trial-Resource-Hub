@@ -385,6 +385,65 @@ footer {
     font-size: 0.85rem;
     color: #2563eb;
 }
+
+/* SCIENTIFIC CITATIONS */
+
+.citation {
+    font-size: 0.75rem;
+    vertical-align: super;
+    line-height: 0;
+    margin-left: 2px;
+}
+
+.citation a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.citation a:hover {
+    text-decoration: underline;
+}
+
+.citation a:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 3px;
+}
+/* EXPANDABLE REFERENCES */
+
+.references-box {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 25px 30px;
+}
+
+.references-box summary {
+    color: #0f172a;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.references-box summary:hover {
+    color: #2563eb;
+}
+
+.references-box ol {
+    margin-top: 25px;
+    padding-left: 25px;
+}
+
+.references-box li {
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+.references-box a {
+    color: #2563eb;
+    font-weight: 600;
+    margin-left: 8px;
+}
     
 </style>
 </head>
@@ -606,6 +665,15 @@ footer {
         infection within 90 days following fracture surgery.
         Results differed between patients with closed
         fractures and patients with open fractures.
+        <sup class="citation">
+    <a
+        href="https://doi.org/10.1056/NEJMoa2307679"
+        target="_blank"
+        rel="noopener noreferrer"
+        title="PREPARE Trial, NEJM 2024"
+        aria-label="Reference 1: PREPARE Trial"
+    >1</a>
+</sup>
     </p>
 
     <div class="card-grid">
@@ -683,6 +751,15 @@ footer {
             iodine povacrylex in alcohol for closed fractures
             in clinical practice aligns with evidence from
             the largest surgical antisepsis trial to date
+            <sup class="citation">
+    <a
+        href="https://doi.org/10.1056/NEJMoa2307679"
+        target="_blank"
+        rel="noopener noreferrer"
+        title="PREPARE Trial, NEJM 2024"
+        aria-label="Reference 1: PREPARE Trial"
+    >1</a>
+</sup>
         </p>
 
     </div>
@@ -705,6 +782,22 @@ footer {
             results, there is unlikely to be another
             randomized controlled trial of this scale
             on this topic in the future.
+            <sup class="citation">
+    <a
+        href="https://doi.org/10.1056/NEJMoa2307679"
+        target="_blank"
+        rel="noopener noreferrer"
+        title="PREPARE Trial, 2024"
+        aria-label="Reference 1: PREPARE Trial"
+    >1</a>,
+    <a
+        href="https://doi.org/10.1086/605926"
+        target="_blank"
+        rel="noopener noreferrer"
+        title="Swenson et al., 2009"
+        aria-label="Reference 2: Swenson et al."
+    >2</a>
+</sup>
         </p>
 
     </div>
@@ -734,6 +827,22 @@ footer {
             povidone-iodine skin antiseptics have been
             shown to have inferior results to chlorhexidine
             gluconate in prior studies.
+            <sup class="citation">
+    <a
+        href="https://doi.org/10.1056/NEJMoa2307679"
+        target="_blank"
+        rel="noopener noreferrer"
+        title="PREPARE Trial, 2024"
+        aria-label="Reference 1: PREPARE Trial"
+    >1</a>,
+    <a
+        href="https://doi.org/10.1056/NEJMoa0810988"
+        target="_blank"
+        rel="noopener noreferrer"
+        title="Darouiche et al., 2010"
+        aria-label="Reference 3: Darouiche et al."
+    >3</a>
+</sup>
         </p>
 
     </div>
@@ -1072,6 +1181,70 @@ footer {
 
 </section>
 
+<!-- SUPPORTING REFERENCES -->
+
+<section class="content-section" id="references">
+
+    <details class="references-box">
+
+        <summary>View Supporting References</summary>
+
+        <ol>
+
+            <li>
+                The PREP-IT Investigators.
+                Skin Antisepsis before Surgical Fixation
+                of Extremity Fractures.
+                <em>N Engl J Med.</em>
+                2024;390:409–420.
+
+                <a
+                    href="https://doi.org/10.1056/NEJMoa2307679"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    View Publication
+                </a>
+            </li>
+
+            <li>
+                Swenson BR, Hedrick TL, Metzger R, et al.
+                Effects of Preoperative Skin Preparation
+                on Postoperative Wound Infection Rates.
+                <em>Infect Control Hosp Epidemiol.</em>
+                2009;30:964–971.
+
+                <a
+                    href="https://doi.org/10.1086/605926"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    View Publication
+                </a>
+            </li>
+
+            <li>
+                Darouiche RO, Wall MJ Jr, Itani KM, et al.
+                Chlorhexidine-Alcohol versus Povidone-Iodine
+                for Surgical-Site Antisepsis.
+                <em>N Engl J Med.</em>
+                2010;362:18–26.
+
+                <a
+                    href="https://doi.org/10.1056/NEJMoa0810988"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    View Publication
+                </a>
+            </li>
+
+        </ol>
+
+    </details>
+
+</section>
+    
 </main>
 
 <!-- FOOTER -->
