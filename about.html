@@ -444,7 +444,63 @@ footer {
     font-weight: 600;
     margin-left: 8px;
 }
-    
+ /* INVESTIGATOR CARD LAYOUT */
+
+.investigator-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.investigator-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 30px 22px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.investigator-photo {
+    width: 190px;
+    height: 235px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 12px;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+.investigator-card h3 {
+    color: #0f172a;
+    margin-bottom: 10px;
+    font-size: 1.15rem;
+}
+
+.investigator-card p {
+    margin-bottom: 10px;
+}
+
+.trial-leadership {
+    max-width: 360px;
+}
+
+@media(max-width: 850px) {
+    .investigator-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media(max-width: 600px) {
+    .investigator-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .trial-leadership {
+        max-width: 100%;
+    }
+}   
 </style>
 </head>
 
@@ -1017,9 +1073,9 @@ footer {
 
     <h3 class="subsection-title">PREPARE Trial Leadership</h3>
 
-    <div class="card-grid">
+    <div class="investigator-grid">
 
-        <div class="card">
+        <div class="investigator-card trial-leadership">
 
             <img
     src="images/gerard-slobogean.jpg"
@@ -1057,9 +1113,9 @@ footer {
         to Decrease Infections in Extremity Fracture Surgery.
     </p>
 
-    <div class="card-grid">
+    <div class="investigator-grid">
 
-        <div class="card">
+        <div class="investigator-card">
 
          <img
     src="images/ashley-levack.jpg"
@@ -1090,7 +1146,7 @@ footer {
 
         </div>
 
-        <div class="card">
+        <div class="investigator-card">
 
             <img
     src="images/nathan-ohara.jpg"
@@ -1118,7 +1174,7 @@ footer {
 
         </div>
 
-        <div class="card">
+        <div class="investigator-card">
 
             <img
     src="images/anthony-harris.jpg"
