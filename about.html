@@ -328,6 +328,64 @@ footer {
         font-size: 2.5rem;
     }
 }
+
+/* INVESTIGATOR HEADSHOTS */
+
+.investigator-photo {
+    width: 100%;
+    max-width: 220px;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 12px;
+    display: block;
+    margin: 0 auto 22px;
+    background: #e2e8f0;
+}
+
+.investigator-card {
+    text-align: center;
+}
+
+.investigator-card h3 {
+    margin-bottom: 10px;
+}
+
+.investigator-card .investigator-role {
+    margin-bottom: 12px;
+}
+
+.investigator-card p {
+    margin-bottom: 10px;
+} 
+
+/* INVESTIGATOR PROFILE LINKS */
+
+.investigator-link {
+    color: #0f172a;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.investigator-link:hover {
+    color: #2563eb;
+    text-decoration: underline;
+}
+
+.investigator-link:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
+/* SUBTLE LINK INDICATOR */
+
+.investigator-link::after {
+    content: " ↗";
+    font-size: 0.85rem;
+    color: #2563eb;
+}
+    
 </style>
 </head>
 
@@ -854,8 +912,25 @@ footer {
 
         <div class="card">
 
-            <h3>Gerard P. Slobogean, MD, MPH</h3>
+            <img
+    src="images/gerard-slobogean.jpg"
+    alt="Professional portrait of Gerard P. Slobogean"
+    class="investigator-photo"
+    loading="lazy"
+>
 
+<h3>
+    <a
+        href="https://medschool.uci.edu/about/leadership-faculty/faculty/gsloboge"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="investigator-link"
+    >
+        Gerard P. Slobogean, MD, MPH
+    </a>
+</h3>
+
+            
             <p class="investigator-role">
                 PREPARE Trial Principal Investigator
             </p>
@@ -877,7 +952,23 @@ footer {
 
         <div class="card">
 
-            <h3>Ashley E. Levack, MD, MAS</h3>
+         <img
+    src="images/ashley-levack.jpg"
+    alt="Professional portrait of Ashley E. Levack"
+    class="investigator-photo"
+    loading="lazy"
+>
+
+<h3>
+    <a
+        href="https://www.luc.edu/stritch/bstri/faculty/profiles/levackashley.shtml"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="investigator-link"
+    >
+        Ashley E. Levack, MD, MAS
+    </a>
+</h3>
 
             <p class="investigator-role">
                 Principal Investigator
@@ -892,8 +983,24 @@ footer {
 
         <div class="card">
 
-            <h3>Nathan N. O'Hara, PhD, MHA</h3>
+            <img
+    src="images/nathan-ohara.jpg"
+    alt="Professional portrait of Nathan N. O'Hara"
+    class="investigator-photo"
+    loading="lazy"
+>
 
+<h3>
+    <a
+        href="https://faculty.uci.edu/profile/?facultyId=7372"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="investigator-link"
+    >
+        Nathan N. O'Hara, PhD, MHA
+    </a>
+</h3>
+            
             <p class="investigator-role">
                 Co-Investigator
             </p>
@@ -904,8 +1011,24 @@ footer {
 
         <div class="card">
 
-            <h3>Anthony D. Harris, MD, MPH</h3>
+            <img
+    src="images/anthony-harris.jpg"
+    alt="Professional portrait of Anthony D. Harris"
+    class="investigator-photo"
+    loading="lazy"
+>
 
+<h3>
+    <a
+        href="https://www.medschool.umaryland.edu/profiles/harris-anthony/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="investigator-link"
+    >
+        Anthony D. Harris, MD, MPH
+    </a>
+</h3>
+            
             <p class="investigator-role">
                 Co-Investigator
             </p>
